@@ -1,0 +1,427 @@
+
+
+<!DOCTYPE html>
+
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#f5f5f7">
+
+<title>김수인을 위한 특별한 선물</title>
+
+<style>
+
+:root {
+
+  --ink: #1d1d1f;
+
+  --muted: #6e6e73;
+
+  --line: #e5e5e7;
+
+  --bg: #f5f5f7;
+
+}
+
+* { box-sizing: border-box; }
+
+body {
+
+  margin: 0;
+
+  background: var(--bg);
+
+  color: var(--ink);
+
+  font-family: -apple-system, BlinkMacSystemFont,
+
+    "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+
+}
+
+main {
+
+  min-height: 100vh;
+
+  display: grid;
+
+  place-items: center;
+
+  padding: 28px 16px;
+
+}
+
+.card {
+
+  width: min(100%, 520px);
+
+  background: white;
+
+  border: 1px solid #ececef;
+
+  border-radius: 30px;
+
+  overflow: hidden;
+
+  box-shadow: 0 18px 60px #0000000d;
+
+}
+
+.top {
+
+  padding: 28px 28px 10px;
+
+  text-align: center;
+
+}
+
+.eyebrow {
+
+  font-size: 11px;
+
+  letter-spacing: .22em;
+
+  color: #86868b;
+
+  font-weight: 700;
+
+}
+
+h1 {
+
+  font-size: clamp(30px, 8vw, 42px);
+
+  letter-spacing: -.06em;
+
+  margin: 13px 0 5px;
+
+}
+
+.sub {
+
+  font-size: 14px;
+
+  color: var(--muted);
+
+}
+
+.visual {
+
+  margin: 8px 20px 0;
+
+  border-radius: 22px;
+
+  background: linear-gradient(145deg, #f7f7f9, #e9ebef);
+
+  height: 220px;
+
+  display: grid;
+
+  place-items: center;
+
+  overflow: hidden;
+
+}
+
+.tablet {
+
+  width: 178px;
+
+  height: 126px;
+
+  border-radius: 13px;
+
+  background: linear-gradient(135deg, #c9cdd3, #7e8791, #e6e8eb);
+
+  padding: 5px;
+
+  transform: rotate(-8deg);
+
+  box-shadow: 0 20px 30px #26313c33;
+
+}
+
+.screen {
+
+  height: 100%;
+
+  border-radius: 9px;
+
+  background: linear-gradient(135deg, #dbe9f5, #aabfd4, #e6d9d0);
+
+  display: grid;
+
+  place-items: center;
+
+}
+
+.mark {
+
+  font-size: 31px;
+
+  color: #ffffffc9;
+
+}
+
+.content {
+
+  padding: 26px 30px 30px;
+
+  text-align: center;
+
+}
+
+.tag {
+
+  display: inline-block;
+
+  border: 1px solid #d8d8dc;
+
+  border-radius: 99px;
+
+  padding: 7px 12px;
+
+  font-size: 10px;
+
+  letter-spacing: .14em;
+
+  font-weight: 700;
+
+  color: #555;
+
+}
+
+h2 {
+
+  font-size: 28px;
+
+  letter-spacing: -.05em;
+
+  margin: 17px 0 8px;
+
+}
+
+.message {
+
+  font-size: 16px;
+
+}
+
+.desc {
+
+  font-size: 13px;
+
+  line-height: 1.7;
+
+  color: var(--muted);
+
+}
+
+.product {
+
+  margin: 23px 0 0;
+
+  padding: 18px;
+
+  border-radius: 16px;
+
+  background: #f5f5f7;
+
+}
+
+.product small {
+
+  display: block;
+
+  color: var(--muted);
+
+  font-size: 11px;
+
+  margin-bottom: 5px;
+
+}
+
+.product strong {
+
+  font-size: 25px;
+
+}
+
+.details {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 12px;
+
+  border-top: 1px solid var(--line);
+
+  margin-top: 22px;
+
+  padding-top: 16px;
+
+  text-align: left;
+
+  font-size: 12px;
+
+}
+
+.details span {
+
+  color: var(--muted);
+
+}
+
+.note {
+
+  font-size: 11px;
+
+  color: #86868b;
+
+  line-height: 1.6;
+
+  margin-top: 19px;
+
+}
+
+footer {
+
+  background: #fafafa;
+
+  border-top: 1px solid #f0f0f2;
+
+  text-align: center;
+
+  padding: 16px;
+
+  color: #86868b;
+
+  font-size: 10px;
+
+  letter-spacing: .04em;
+
+}
+
+@media (min-width: 600px) {
+
+  .visual { height: 250px; }
+
+  .tablet { transform: rotate(-8deg) scale(1.12); }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<article class="card">
+
+<header class="top">
+
+  <div class="eyebrow">A LITTLE SURPRISE FOR YOU</div>
+
+  <h1>생일 축하해!</h1>
+
+  <p class="sub">오늘은 네가 주인공인 날</p>
+
+</header>
+
+<section class="visual">
+
+  <div class="tablet">
+
+    <div class="screen">
+
+      <div class="mark"></div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="content">
+
+  <span class="tag">
+
+    SPECIAL GIFT · EXCHANGE TICKET
+
+  </span>
+
+  <h2>iPad 12gen</h2>
+
+  <p class="message">너를 위한 특별한 선물</p>
+
+  <p class="desc">
+
+    새로운 아이패드가 출시되면<br>
+
+    마음에 드는 모델과 색상을 함께 골라보자.
+
+  </p>
+
+  <div class="product">
+
+    <small>너를 위한 특별한 선물</small>
+
+    <strong>iPad 12gen</strong>
+
+  </div>
+
+  <div class="details">
+
+    <span>선물 받는 사람</span>
+
+    <strong>김수인</strong>
+
+  </div>
+
+  <div class="details">
+
+    <span>교환 시기</span>
+
+    <strong>2027년 신형 출시 후</strong>
+
+  </div>
+
+  <div class="details">
+
+    <span>교환 방법</span>
+
+    <strong>함께 고르고 구매하기</strong>
+
+  </div>
+
+  <p class="note">
+
+    본 교환권은 마음을 담은 디지털 선물 약속입니다.<br>
+
+    실제 Apple 발행 상품권이나 결제 수단은 아닙니다.
+
+  </p>
+
+</section>
+
+<footer>
+
+  MADE WITH LOVE · HAPPY BIRTHDAY
+
+</footer>
+
+</article>
+
+</main>
+
+</body>
+
+</html>
